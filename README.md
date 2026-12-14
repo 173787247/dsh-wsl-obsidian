@@ -1,6 +1,6 @@
 # dsh-wsl-obsidian
 
-> **DSH 0.3.0-rc.1:** verified against DeepSeek Harness `0.3.0-rc.1` (`engines.dsh: ^0.3.0-rc.1`).
+> **DSH 0.3.0-rc.2:** verified against DeepSeek Harness `0.3.0-rc.2` (`engines.dsh: ^0.3.0-rc.2`).
 > **Install set:** optional companion to [dsh-wsl-kit](https://github.com/173787247/dsh-wsl-kit). Not in `KIT_SET=daily`. Fault tree: [TROUBLESHOOTING.md](https://github.com/173787247/dsh-wsl-kit/blob/master/docs/TROUBLESHOOTING.md).
 
 DeepSeek Harness plugin: **WSL agent ↔ Windows Obsidian vault** — `obsidian_status` / `open` / `list` / `search` / `read` / `write` / `append`.
@@ -25,8 +25,8 @@ Keep the vault on **Windows NTFS**. Opening a vault from `\\wsl$\…` breaks Obs
 | Field | Value |
 |-------|-------|
 | **Plugin** | `dsh-wsl-obsidian` **0.2.1** |
-| **Minimum dsh** | ≥ **0.3.0-rc.1** |
-| **Latest verified** | See [dsh-wsl-kit Compatibility](https://github.com/173787247/dsh-wsl-kit#compatibility-2026-09) (currently **`0.3.0-rc.1`**) — single source of truth for the suite |
+| **Minimum dsh** | ≥ **0.3.0-rc.2** |
+| **Latest verified** | See [dsh-wsl-kit Compatibility](https://github.com/173787247/dsh-wsl-kit#compatibility-2026-09) (currently **`0.3.0-rc.2`**) — single source of truth for the suite |
 | **Kit set** | optional (not in `daily`) |
 | **Obsidian** | Windows desktop app (install from [obsidian.md](https://obsidian.md)) |
 
