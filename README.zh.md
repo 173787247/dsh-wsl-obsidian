@@ -1,6 +1,6 @@
 # dsh-wsl-obsidian
 
-> **DSH 0.3.0-rc.2：** 已适配 DeepSeek Harness `0.3.0-rc.2`（`engines.dsh: ^0.3.0-rc.2`）。
+> **DSH 0.3.0-rc.4：** 已适配 DeepSeek Harness `0.3.0-rc.4`（`engines.dsh: ^0.3.0-rc.4`）。
 > **套件安装：** 可选配套 [dsh-wsl-kit](https://github.com/173787247/dsh-wsl-kit)。默认不在 `KIT_SET=daily`。故障树：[TROUBLESHOOTING.zh.md](https://github.com/173787247/dsh-wsl-kit/blob/master/docs/TROUBLESHOOTING.zh.md)。
 
 DeepSeek Harness 插件：**WSL 里的 dsh agent ↔ Windows 上的 Obsidian vault**，提供 `obsidian_status` / `open` / `list` / `search` / `read` / `write` / `append`。
@@ -25,8 +25,8 @@ vault 请放在 **Windows NTFS**。用 Windows Obsidian 打开 `\\wsl$\…` 下�
 | 项 | 值 |
 |----|----|
 | **插件** | `dsh-wsl-obsidian` **0.2.1** |
-| **最低 dsh** | ≥ **0.3.0-rc.2** |
-| **最新验证** | 以 [dsh-wsl-kit 兼容性](https://github.com/173787247/dsh-wsl-kit#compatibility-2026-09) 为准（当前 **`0.3.0-rc.2`**）— 套件唯一真源 |
+| **最低 dsh** | ≥ **0.3.0-rc.4** |
+| **最新验证** | 以 [dsh-wsl-kit 兼容性](https://github.com/173787247/dsh-wsl-kit#compatibility-2026-09) 为准（当前 **`0.3.0-rc.4`**）— 套件唯一真源 |
 | **套件档位** | 可选（不在 `daily`） |
 | **Obsidian** | Windows 桌面版（[obsidian.md](https://obsidian.md)） |
 
